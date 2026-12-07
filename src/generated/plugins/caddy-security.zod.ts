@@ -92,6 +92,7 @@ export const appSchema = z.object({
   oauth_login_stores: z.array(z.unknown()).optional(),
   access_signers: z.array(z.unknown()).optional(),
   refresh_stores: z.array(z.unknown()).optional(),
+  documents_stores: z.array(z.unknown()).optional(),
   messaging_providers: z.array(z.unknown()).optional(),
   registration_workflows: z.array(z.unknown()).optional(),
   claims_enrichment: z.array(z.union([claimsEnrichmentBindingSchema, z.undefined()])).optional(),

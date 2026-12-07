@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.14.1](https://github.com/viaalink/asd-caddy-api-client/compare/v0.14.0...v0.14.1) (2026-12-07)
+
+### Changed
+
+- Types regenerated from caddy-security v1.8.1 (was v1.7.0; [diff](https://github.com/greenpau/caddy-security/compare/v1.7.0...v1.8.1)).
+- Types regenerated from go-authcrunch v1.7.1 (was v1.6.0; [diff](https://github.com/greenpau/go-authcrunch/compare/v1.6.0...v1.7.1)).
+- Types regenerated from caddy-l4 master@83261ed (was master@1353123; [diff](https://github.com/mholt/caddy-l4/compare/1353123db5e2...83261eddca6a)).
+
 ## [0.14.0](https://github.com/viaalink/asd-caddy-api-client/compare/v0.13.0...v0.14.0) (2026-11-26)
 
 ### Added

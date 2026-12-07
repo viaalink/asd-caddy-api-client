@@ -83,6 +83,11 @@ export interface App {
    */
   refresh_stores?: unknown[];
   /**
+   * DocumentsStoreConfigs declares external File Vault factories. AuthCrunch
+   * opens and closes each selected backend with its owning portal.
+   */
+  documents_stores?: unknown[];
+  /**
    * MessagingProviderConfigs declares caller-owned notification backends.
    */
   messaging_providers?: unknown[];
@@ -331,13 +336,7 @@ export type RegistrationWorkflowBackendModule = any /* plugin.RegistrationWorkfl
 // source: caddyfile_user.go
 
 //////////
-// source: command_api_key.go
-
-//////////
 // source: command_credentials.go
-
-//////////
-// source: command_identity_sqlite.go
 
 //////////
 // source: command_local.go
