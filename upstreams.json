@@ -67,8 +67,8 @@
       },
       "pin": {
         "ref": "master",
-        "commit": "83261eddca6a4a20bcdb8790f6393d9e6f140abf",
-        "updated": "2026-12-07"
+        "commit": "dfd9bd8cac9f46f512d5383851a2a447629ea78b",
+        "updated": "2026-12-28"
       },
       "tygoConfig": "scripts/upstreams/tygo/caddy-l4.yaml",
       "generator": "generate:plugin-types (scripts/generate-plugin-types.ts)",
@@ -189,7 +189,7 @@
     {
       "caddy": "v2.11.9",
       "library": "0.12.0 and later",
-      "vscode": "next release",
+      "vscode": "0.5.1 and later",
       "validation": "Upstream update PR: types regenerated from this source, then `just check` (CI runs the unit and differential fuzz tests on this binary), `just build` and `just vscode-test` on the regenerated schemas."
     },
     {
