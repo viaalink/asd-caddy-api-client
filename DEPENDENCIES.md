@@ -43,7 +43,7 @@ by hand before trusting the output.
 | -------------- | --------- | -------------------- | ---------- |
 | caddy-security | v1.8.1    | local/caddy-security | 2026-12-07 |
 | go-authcrunch  | v1.7.1    | local/go-authcrunch  | 2026-12-07 |
-| caddy-l4       | `83261ed` | local/caddy-l4       | 2026-12-07 |
+| caddy-l4       | `dfd9bd8` | local/caddy-l4       | 2026-12-28 |
 
 **v1.1.59 → v1.1.64 notes:** caddy-security's own exported struct shape is unchanged
 (zero `json:"..."` tag diffs) — `caddy-security.ts`/`.zod.ts` regenerate byte-identical.
@@ -62,7 +62,7 @@ only.
 
 | Component | Upstream                    | Pinned                                                                    | Updated    |
 | --------- | --------------------------- | ------------------------------------------------------------------------- | ---------- |
-| caddy-l4  | `github.com/mholt/caddy-l4` | commit `e54f24a1a59b099d22778ed423935cde56d83d4b` (master, merge of #492) | 2026-12-07 |
+| caddy-l4  | `github.com/mholt/caddy-l4` | commit `e54f24a1a59b099d22778ed423935cde56d83d4b` (master, merge of #492) | 2026-12-28 |
 
 Pinned to a commit, not a tag: the latest tag (`v0.1.2`, 2026-07-15) is months behind what
 everyone builds (`xcaddy build --with github.com/mholt/caddy-l4` takes the default branch). The
